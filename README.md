@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Lumanu is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Lumanu provides a payment and compliance infrastructure tailored for the creator economy. It acts as the merchant of record, handling onboarding, compliance, payouts, and tax reporting for creators, brands, agencies, and platforms. The service streamlines payments and regulatory obligations, enabling seamless monetization across multiple channels while ensuring legal and financial compliance.
+
+**Areas:** Company · Payments · Compliance · CreatorEconomy · FinTech
+
+## Lumanu on APIs.io
+
+Everything profiled for Lumanu is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lumanu/](https://apis.io/providers/lumanu/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Lumanu Funding API](https://apis.io/apis/lumanu/lumanu-funding-api/) — The Funding API from Lumanu, for funding.
+- [Lumanu Payable API](https://apis.io/apis/lumanu/lumanu-payable-api/) — The Payable API from Lumanu, for payable.
+- [Lumanu Role API](https://apis.io/apis/lumanu/lumanu-role-api/) — The Role API from Lumanu, for role.
+- [Lumanu User API](https://apis.io/apis/lumanu/lumanu-user-api/) — The User API from Lumanu, for user.
+- [Lumanu Workspace API](https://apis.io/apis/lumanu/lumanu-workspace-api/) — The Workspace API from Lumanu, for workspace.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Lumanu Webhooks](https://apis.io/asyncapis/lumanu/lumanu-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Lumanu Agentic Access](https://apis.io/agentic-access/lumanu/lumanu-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CustomFieldPolicy](https://apis.io/schemas/lumanu/lumanu-custom-field-policy/)
+- [Funding](https://apis.io/schemas/lumanu/lumanu-funding/)
+- [Partner](https://apis.io/schemas/lumanu/lumanu-partner/)
+- [PartnerInvite](https://apis.io/schemas/lumanu/lumanu-partner-invite/)
+- [Payable](https://apis.io/schemas/lumanu/lumanu-payable/)
+- [Workspace](https://apis.io/schemas/lumanu/lumanu-workspace/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lumanu Context](https://apis.io/jsonld/lumanu/lumanu-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Lumanu API Rules](https://apis.io/rules/lumanu/lumanu-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Lumanu Authentication](https://apis.io/security/lumanu/lumanu-authentication/)
+- [Lumanu Domain Security](https://apis.io/security/lumanu/lumanu-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Lumanu Plans Pricing](https://apis.io/plans/lumanu/lumanu-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.lumanu.com/)
+- [Documentation](https://developers.lumanu.com/)
+- [Getting started](https://developers.lumanu.com/docs/quickstart-guide)
+- [API reference](https://developers.lumanu.com/reference)
+- [Pricing](https://www.lumanu.com/pricing)
+- [Support](https://help.lumanu.com/)
+- [Changelog](https://developers.lumanu.com/changelog)
+- [Blog](https://www.lumanu.com/blog/lumanu-plaid)
+- [Terms of service](https://www.lumanu.com/terms-and-conditions)
+- [Privacy policy](https://www.lumanu.com/privacy-policy)
+- [Status](https://status.lumanu.com/)
+
+## API Evangelist rating
+
+**Kin Score 56.9** — strong · rubric 0.27.0 · scored 2026-12-15
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 66.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 39.5 |
+| Developer ergonomics | 61.2 |
+| Access clarity | 31.6 |
+
+**Agent readiness 61.7** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.3** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lumanu/](https://apis.io/providers/lumanu/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Lumanu: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lumanu/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
